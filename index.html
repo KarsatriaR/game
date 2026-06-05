@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ular Tangga</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">🪜</div>
+        <div>
+          <div class="title">Ular Tangga 18+</div>
+          <div class="subtitle">Offline multiplayer · 60 kotak</div>
+        </div>
+      </div>
+      <div class="status" id="status">Siap bermain</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel" id="setupPanel">
+        <h2>Setup Pemain</h2>
+
+        <div class="grid2">
+          <label class="field">
+            <span>Jumlah pemain</span>
+            <select id="playerCount">
+              <option value="2">2 pemain</option>
+              <option value="3">3 pemain</option>
+              <option value="4" selected>4 pemain</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Mulai dari</span>
+            <select id="startingCell">
+              <option value="1" selected>Kotak 1</option>
+              <option value="0">Kotak 0 (opsional)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="players" id="playersArea"></div>
+
+        <div class="actions">
+          <button class="btn primary" id="btnStart" type="button">
+            Mulai Game
+          </button>
+          <button class="btn" id="btnReset" type="button">Reset</button>
+        </div>
+
+        <div class="hint">
+          Kalo mau bermain , harus siap berdedikasi mengikuti aturan yang ada
+        </div>
+      </section>
+
+      <!-- Placeholder untuk kompatibilitas (tidak dipakai). -->
+      <section class="panel game" id="gamePanel" hidden></section>
+    </main>
+
+    <footer class="footer">Dibuat untuk hiburan.</footer>
+
+    <script src="index_game_bridge.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ular Tangga - Game</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">🪜</div>
+        <div>
+          <div class="title">Ular Tangga 18+</div>
+          <div class="subtitle">
+            Multiplayer offline · 60 kotak · Truth/Dare
+          </div>
+        </div>
+      </div>
+      <div class="status" id="status">Loading…</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel game" id="gamePanel">
+        <div class="game-header">
+          <div class="turn">Giliran: <span id="turnPlayer">-</span></div>
+          <div class="controls">
+            <button class="btn primary" id="btnRoll" type="button">
+              Lempar dadu
+            </button>
+            <button class="btn" id="btnBack" type="button">Kembali</button>
+          </div>
+        </div>
+
+        <div class="content">
+          <div class="boardWrap">
+            <div class="boardMeta">
+              <div class="badge" id="badgeRoll">Hasil dadu: -</div>
+              <div class="badge" id="badgePos">Posisi: -</div>
+            </div>
+            <div class="board" id="board" aria-label="Papan ular tangga"></div>
+          </div>
+
+          <div class="side">
+            <div class="card">
+              <h3>Kartu Truth or Dare</h3>
+              <div class="cardBody">
+                <div class="pill" id="cardType">-</div>
+                <div class="bigQuote" id="cardText">Belum ada kartu.</div>
+                <div class="small" id="cardFrom">Dipicu oleh kotak: -</div>
+              </div>
+              <div class="actions">
+                <button class="btn" id="btnReveal" disabled type="button">
+                  Reveals / Konfirmasi
+                </button>
+                <button class="btn" id="btnNext" disabled type="button">
+                  Lanjut
+                </button>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Log</h3>
+              <div class="log" id="log"></div>
+            </div>
+
+            <div class="card">
+              <h3>Aturan singkat</h3>
+              <ul class="rules">
+                <li>Setiap giliran: lempar dadu 1-6.</li>
+                <li>
+                  Jika mendarat di ujung, pindah sesuai panah (ular/tangga).
+                </li>
+                <li>
+                  Jika mendarat di kotak <i>Truth/Dare</i>, pemain mengambil
+                  kartu.
+                </li>
+                <li>Mode: offline 1 perangkat.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">Dibuat untuk hiburan.</footer>
+
+    <script src="script_game.js"></script>
+  </body>
+</html>
